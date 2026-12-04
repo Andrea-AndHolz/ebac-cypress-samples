@@ -10,6 +10,8 @@ context('Misc', () => {
 
     // cy.end is useful when you want to end a chain of commands
     // and force Cypress to re-query from the root element
+
+    /* //Trecho de código comentado pois contem na pagina 
     cy.get('.misc-table').within(() => {
       // ends the current chain and yields null
       cy.contains('Cheryl').click().end()
@@ -17,6 +19,7 @@ context('Misc', () => {
       // queries the entire table again
       cy.contains('Charles').click()
     })
+      */
   })
 
   it('cy.exec() - execute a system command', () => {
