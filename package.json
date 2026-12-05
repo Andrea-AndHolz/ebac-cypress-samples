@@ -4,13 +4,16 @@
   "description": "Default Cypress Tests",
   "main": "index.js",
   "scripts": {
-    "test": "npx cypress run" 
-    
+    "test": "npx cypress run --browser chrome"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Andrea-AndHolz/ebac-cypress-samples"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "dependencies": {
-    "cypress": "^15.1.0"
+  "devDependencies": {
+    "cypress": "^16.5.0"
   }
 }

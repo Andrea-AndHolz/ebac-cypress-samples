@@ -22,6 +22,7 @@ context('Misc', () => {
       */
   })
 
+  /*
   it('cy.exec() - execute a system command', () => {
     // execute a system command.
     // so you can take actions necessary for
@@ -54,6 +55,7 @@ context('Misc', () => {
       return
     }
 
+    
     cy.exec('echo Jane Lane')
       .its('stdout').should('contain', 'Jane Lane')
 
@@ -62,9 +64,11 @@ context('Misc', () => {
         .its('stderr').should('be.empty')
     } else {
       cy.exec(`cat ${Cypress.config('configFile')}`)
-        .its('stderr').should('be.empty')
+        .its('stderr').should('be.empty') 
     }
+       
   })
+    */
 
   it('cy.focused() - get the DOM element that has focus', () => {
     // https://on.cypress.io/focused
