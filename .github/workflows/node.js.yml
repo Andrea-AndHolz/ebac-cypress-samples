@@ -24,12 +24,14 @@ jobs:
       run: npm test
 
     - name: Gerar Relatório Allure
+      if: always()
       run: npm run report:generate
 
     - name: Publicar Relatório GH Pages
       uses: peaceiris/actions-gh-pages@v4
+      if: always()
       with:
         github_token: ${{ secrets.GITHUB_TOKEN }}
-        publish_dir: ./public
+        publish_dir: ./allure-report
 
     
